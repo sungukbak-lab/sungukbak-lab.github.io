@@ -49,7 +49,7 @@ nav .btn{color:#fff;padding:8px 16px;font-size:14px}
 <header><div class="wrap bar">
   <a class="brand" href="#top"><picture><source srcset="logo-white.png" media="(prefers-color-scheme: dark)"><img class="lg-h" src="logo-red.png" alt="법무법인 선"></picture><span>박성욱 변호사<small>대표변호사</small></span></a>
   <nav>
-    <a href="#about">변호사 소개</a><a href="#cases">성공사례</a><a href="#youtube">유튜브</a><a href="#practice">업무분야</a><a href="#process">업무절차</a><a href="#location">오시는길</a>
+    <a href="#about">변호사 소개</a><a href="#cases">성공사례</a><a href="#youtube">유튜브</a><a href="#blog">블로그</a><a href="#practice">업무분야</a><a href="#process">업무절차</a><a href="#location">오시는길</a>
     <a class="btn" href="#consult">상담예약</a>
   </nav>
 </div></header>
@@ -186,6 +186,34 @@ m.addEventListener('click',function(){n+=1000;draw();});draw();})();
   <div class="vmore"><button type="button" class="btn2" id="v-more">영상 더 보기</button><a class="btn" href="https://www.youtube.com/@subak01" target="_blank" rel="noopener">채널에서 더 보기</a></div>
 </div></section>
 <script>document.getElementById('v-more').addEventListener('click',function(){document.getElementById('v-list').classList.add('all');this.hidden=true;});</script>
+
+<style>
+.blist{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--line)}
+.blist li{border-bottom:1px solid var(--line)}
+.blist a{display:block;padding:13px 2px;color:inherit;text-decoration:none}
+.blist a:hover b{text-decoration:underline}
+.blist b{display:block;font-family:"Noto Serif KR",serif;font-weight:500;font-size:16px;line-height:1.5;word-break:keep-all}
+.blist small{color:var(--muted);font-size:12.5px}
+.bnote{color:var(--muted);font-size:14px;margin:0 0 18px}
+</style>
+<section id="blog"><div class="wrap">
+  <div class="eyebrow">Naver Blog</div><h2 class="sec-title">블로그 글</h2>
+  <p class="bnote" id="b-note">글을 불러오는 중입니다.</p>
+  <ul class="blist" id="b-list" hidden></ul>
+  <a class="btn" href="https://blog.naver.com/sungukbak" target="_blank" rel="noopener">블로그 전체 보기</a>
+</div></section>
+<script>
+(function(){var note=document.getElementById('b-note'),list=document.getElementById('b-list'),home='https://blog.naver.com/sungukbak';
+function fail(){note.textContent='최근 글은 블로그에서 보실 수 있습니다.';}
+if(!self.fetch){fail();return;}
+fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://rss.blog.naver.com/sungukbak.xml')).then(function(r){return r.json();}).then(function(d){
+  var it=(d&&d.items)||[];if(!it.length){fail();return;}
+  it.slice(0,6).forEach(function(x){var li=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),sm=document.createElement('small');
+    var u=String(x.link||'');a.href=/^https:\/\/(m\.)?blog\.naver\.com\//.test(u)?u:home;a.target='_blank';a.rel='noopener';
+    b.textContent=String(x.title||'').slice(0,120);sm.textContent=String(x.pubDate||'').slice(0,10).replace(/-/g,'. ');
+    a.appendChild(b);a.appendChild(sm);li.appendChild(a);list.appendChild(li);});
+  list.hidden=false;note.hidden=true;}).catch(fail);})();
+</script>
 
 <style>
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
