@@ -49,7 +49,7 @@ nav .btn{color:#fff;padding:8px 16px;font-size:14px}
 <header><div class="wrap bar">
   <a class="brand" href="#top"><picture><source srcset="logo-white.png" media="(prefers-color-scheme: dark)"><img class="lg-h" src="logo-red.png" alt="법무법인 선"></picture><span>박성욱 변호사<small>대표변호사</small></span></a>
   <nav>
-    <a href="#about">변호사 소개</a><a href="#cases">성공사례</a><a href="#youtube">유튜브</a><a href="#blog">블로그</a><a href="#practice">업무분야</a><a href="#process">업무절차</a><a href="#location">오시는길</a>
+    <a href="#about">변호사 소개</a><a href="#cases">성공사례</a><a href="#youtube">유튜브</a><a href="#blog">블로그</a><a href="#press">언론보도</a><a href="#practice">업무분야</a><a href="#process">업무절차</a><a href="#location">오시는길</a>
     <a class="btn" href="#consult">상담예약</a>
   </nav>
 </div></header>
@@ -216,6 +216,20 @@ fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https:
 </script>
 
 <style>
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plist li{border-bottom:1px solid var(--line)}
+.plist a{display:block;padding:14px 2px;color:inherit;text-decoration:none}
+.plist a:hover b{text-decoration:underline}
+.plist small{display:block;font-size:12.5px;font-weight:700;color:var(--crimson);letter-spacing:.02em}
+.plist b{display:block;font-family:"Noto Serif KR",serif;font-weight:500;font-size:16.5px;line-height:1.5;margin:2px 0 4px;word-break:keep-all}
+.plist span{display:block;font-size:14px;color:var(--muted)}
+</style>
+<section id="press"><div class="wrap">
+  <div class="eyebrow">Press</div><h2 class="sec-title">언론보도</h2>
+  <ul class="plist"><li><a href="https://biz.heraldcorp.com/article/10788873" target="_blank" rel="noopener"><small>헤럴드경제 · 2026. 7. 1.</small><b>발령 1년 스스로 삶 등진 선생님…유족의 ‘직내괴’ 의구심, 대답 없는 정부</b><span>한국국제학교 교사 사망 사건에서 직장 내 괴롭힘 조사 결과의 공개를 구한 정보공개거부처분 취소소송 1심 승소를 이끈 유족 측 대리인으로 소개되었습니다.</span></a></li><li><a href="https://dealsite.co.kr/articles/163629" target="_blank" rel="noopener"><small>딜사이트 · 2026. 7. 1.</small><b>손정의가 찜한 물 배터리…코스모스랩 200억 유치</b><span>코스모스랩의 200억 원 투자 유치에서 회사를 대리해 투자계약 자문을 맡은 법무법인 선 기업자문팀의 변호사로 소개되었습니다.</span></a></li><li><a href="https://suhnlaw.com/bbs/board.php?bo_table=notice&amp;wr_id=46" target="_blank" rel="noopener"><small>CEO저널 · 2025. 9. 1.</small><b>법무법인 선(選), ‘테헤란로 별관’ 개소…차세대 선두 로펌 성장 가속화</b><span>김희연·박성욱·이혜린 대표변호사가 별관 개소의 의미를 밝힌 기사입니다.</span></a></li><li><a href="https://suhnlaw.com/bbs/board.php?bo_table=notice&amp;wr_id=39" target="_blank" rel="noopener"><small>인터뷰 · 2025. 1. 31.</small><b>“위클리 브리핑이 ‘원팀’의 동력”</b><span>의뢰인의 위로와 일상 회복까지 돕는 로펌, B2C 법률서비스를 B2B 수준으로 끌어올리겠다는 목표를 밝힌 인터뷰입니다.</span></a></li><li><a href="https://suhnlaw.com/bbs/board.php?bo_table=notice&amp;wr_id=38" target="_blank" rel="noopener"><small>뉴스리포트 · 2025. 1. 2.</small><b>김희연·박성욱·이혜린 법무법인 선(選) 대표변호사, “B2C 법률시장의 게임체인저 꿈꾼다”</b><span>군판사, 세종, 김앤장, 쿠팡을 거친 경력과 함께, 여러 분야가 얽힌 문제를 한 번에 다루는 변호사가 필요하다는 생각을 밝힌 인터뷰입니다.</span></a></li></ul>
+</div></section>
+
+<style>
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .area{background:var(--card);border:1px solid var(--line);padding:20px}
 .area h3{font-size:18px;margin-bottom:10px}
@@ -292,7 +306,7 @@ details{font-size:13.5px;color:var(--muted)}#c-result{font-size:14.5px;font-weig
       <dt>팩스</dt><dd>02-6212-5501</dd>
       <dt>지하철</dt><dd>2호선 역삼역 1번 출구에서 390m</dd>
     </dl>
-    <div class="mapbox"><iframe title="법무법인 선 위치" loading="lazy" src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C%20226&z=17&output=embed"></iframe><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C%20226" target="_blank" rel="noopener">네이버 지도에서 보기</a></div>
+    <div class="mapbox"><iframe title="법무법인 선 위치" loading="lazy" src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C%20226&z=17&output=embed"></iframe><a href="https://naver.me/G0p3xI2X" target="_blank" rel="noopener">네이버 지도에서 보기</a></div>
   </div>
 </div></section>
 
